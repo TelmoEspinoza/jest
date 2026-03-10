@@ -3,7 +3,7 @@ const functions ={
     isNull:() =>null,
     checkValue: x => x,
     createUser: () => {
-        const user = {firstName:'Telmo', lastName:'Espinoza'};
+        const user = {firstName:'Frank', lastName:'Esparza'};
         return user;
     }
 };
